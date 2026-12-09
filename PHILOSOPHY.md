@@ -1,0 +1,3 @@
+- I will be developing this with AI. 
+- I want this project to be Open-Source always.  
+- All development will be verified from end-users and scientific communities to keep the information up to date and accurate.
