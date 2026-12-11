@@ -130,6 +130,3 @@ WildYard is a commitment to learning, conservation, open collaboration and respo
 The natural world does not exist separately from us. We are part of it, and we have a responsibility to care for it.
 
 Every backyard matters. Every habitat matters. Every bird matters!
-
-
-
